@@ -2,6 +2,8 @@
 
 > Your Creative Ideas, One Prompt Away.
 
+**🔗 網站：<https://xym0116.github.io/ai-prompt-pocket/>**
+
 填空就能產生給 AI 的完整 prompt：簡報、口頭報告講稿、專題海報、書面報告、網站，以及來回修改用的 prompts。適用於課堂與職場。
 
 ## 功能
