@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AI Prompt Pocket — Your Creative Ideas, One Prompt Away.</title>
+  <meta name="description" content="填空就能產生完整 prompt 的工具：簡報、口頭報告講稿、專題海報、書面報告、網站，以及來回修改用的 prompts。">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:title" content="AI Prompt Pocket">
+  <meta property="og:description" content="Your Creative Ideas, One Prompt Away. 填空就能產生給 AI 的完整 prompt。">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#" data-skip>跳到主要內容</a>
+
+  <header class="nav">
+    <div class="container">
+      <a class="brand" href="#/" aria-label="AI Prompt Pocket 首頁">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v8a8 8 0 0 1-16 0z" fill="none" stroke="#cdb07a" stroke-width="1.6"/><path d="M4 9h16" stroke="#cdb07a" stroke-width="1.6"/><circle cx="12" cy="14.2" r="1.6" fill="#ecebe6"/></svg>
+        <span>AI Prompt Pocket</span>
+        <small>V1</small>
+      </a>
+      <nav class="nav-links" aria-label="主要導覽">
+        <a href="#/build/slides" data-nav="build">產生器</a>
+        <a href="#/refine" data-nav="refine">修改用</a>
+        <a href="#/guide" data-nav="guide">原則</a>
+        <a class="ext" href="https://github.com/xym0116/ai-prompt-pocket" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="foot">
+    <div class="container">
+      <span class="en">Your Creative Ideas, One Prompt Away.</span>
+      <span>AI Prompt Pocket · 開源專案 · <a href="https://github.com/xym0116/ai-prompt-pocket" target="_blank" rel="noopener">GitHub</a></span>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <p style="padding:24px;text-align:center">這個網站需要啟用 JavaScript 才能使用。</p>
+  </noscript>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
